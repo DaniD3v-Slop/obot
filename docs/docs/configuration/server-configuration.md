@@ -334,6 +334,18 @@ The runtime backend to use for running MCP servers: docker or kubernetes.
 
 **Default:** `kubernetes` in the helm chart, `docker` otherwise
 
+### `OBOT_SERVER_MCPDOCKER_HOST` {#obot_server_mcpdocker_host}
+
+Host Obot connects to for MCP server ports published by the docker backend. Unused when Obot runs as a container on that Docker.
+
+**Default:** `localhost`
+
+### `OBOT_SERVER_MCPDOCKER_PUBLISH_ADDRESS` {#obot_server_mcpdocker_publish_address}
+
+Address the docker backend publishes MCP server ports on. Set to `0.0.0.0` when `OBOT_SERVER_MCPDOCKER_HOST` is not the Docker host itself.
+
+**Default:** `127.0.0.1`
+
 ### `OBOT_SERVER_MCPBASE_IMAGE` {#obot_server_mcpbase_image}
 
 Base image for MCP servers in Kubernetes or Docker. Also used for Docker setup containers for wrapper configuration and file configuration across runtimes. Custom images must provide `sh`, `cp`, and `rm`, and support running setup as root.

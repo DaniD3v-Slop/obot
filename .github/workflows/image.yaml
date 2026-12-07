@@ -41,7 +41,7 @@ jobs:
           build-args: |
             BASE_IMAGE=ghcr.io/obot-platform/obot/base:latest
             MODEL_DATA_URL=https://upgrade-server.obot.ai/v1/model-data
-            PROVIDERS_IMAGE=ghcr.io/danid3v-slop/obot-providers:sha-e20414502d6efe8ab70e6d3b619ae2061eb7f149@sha256:f6e79909f9398cfafdb0a7518b6e4c9806cb6ccbeae354be57e9ddb788314b78
+            PROVIDERS_IMAGE=ghcr.io/danid3v-slop/obot-providers:sha-fd31af95e89c92ea41b6983ef0d12f63c925fef8@sha256:ea1e576bdb7dbddceb86ba495d11e6fe56cad7bb082e0f88d732b33da6722c50
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}

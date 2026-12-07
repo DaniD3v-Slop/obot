@@ -3,6 +3,7 @@ name: Image
 on:
   push:
     branches: [homelab]
+  workflow_dispatch:
 
 permissions:
   contents: read
